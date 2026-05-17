@@ -7,7 +7,7 @@ A native Android app for editing markdown notes that live in a git repository. T
 ## Target platform
 
 - **Language:** Kotlin
-- **UI:** Jetpack Compose (Material 3)
+- **UI:** Jetpack Compose (Material 3 Expressive)
 - **Min SDK:** 28 (Android 9). Target latest stable.
 - **Build:** Gradle with Kotlin DSL.
 - **Package name:** `dev.skylled.tengu`
@@ -42,7 +42,7 @@ All repos live under `context.filesDir/repos/<repo-id>/`, where `<repo-id>` is a
 
 EncryptedSharedPreferences holds PATs keyed by repo UUID.
 
-This is sandboxed, so the user can't open the files from another app. That's an accepted tradeoff for v1 — git is the export path. Document this in onboarding.
+This is sandboxed, so the user can't open the files from another app. That's an accepted tradeoff — git is the export path. Document this in onboarding.
 
 ## Data model (Room)
 
@@ -181,7 +181,7 @@ If the host requires SSO/OAuth (e.g. some GitHub Enterprise setups), document th
 2. Add JGit next, behind a `GitService` interface. Stub it for tests; the real implementation calls JGit. Implement clone first, then status, then commit, then pull, then push.
 3. Build the Compose UI bottom-up: file browser before editor, editor before preview integration, preview before toolbar.
 4. Markwon Editor's `MarkwonEditor` integrates with `EditText` more naturally than `BasicTextField`. It's acceptable to use `AndroidView { EditText(...) }` for the editor surface in v1 if Compose-native highlighting proves painful — flag the tradeoff in code, don't silently regress.
-5. Test on a real device with a real GitHub repo early and often. JGit on Android has historically had quirks around `sun.security` and JCE providers; if you hit `NoSuchAlgorithmException` style errors, BouncyCastle may need to be added.
+5. Test on a real device with a real GitHub repo (https://github.com/skylled/skylled-web) early and often. JGit on Android has historically had quirks around `sun.security` and JCE providers; if you hit `NoSuchAlgorithmException` style errors, BouncyCastle may need to be added.
 6. Internal storage path: use `context.filesDir`, not `getExternalFilesDir`. Document the implication (uninstall wipes local clones) in the README and onboarding.
 
 ## Acceptance criteria for v1
