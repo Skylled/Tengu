@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tengu</string>
+
+    <!-- Repo list -->
+    <string name="repos_title">Repositories</string>
+    <string name="add_repository">Add repository</string>
+    <string name="empty_repos_title">No repositories yet</string>
+    <string name="empty_repos_body">Tengu edits markdown notes that live in a git repo. Add a repository to clone it into the app and start editing.</string>
+    <string name="sync_now">Sync now</string>
+    <string name="remove_repository">Remove repository</string>
+    <string name="remove_repository_confirm">Remove this repository? The local clone and stored token will be deleted. Commits not yet pushed will be lost.</string>
+    <string name="never_synced">never synced</string>
+
+    <!-- Add repo -->
+    <string name="display_name">Display name</string>
+    <string name="remote_url">Remote URL</string>
+    <string name="username">Username</string>
+    <string name="personal_access_token">Personal access token</string>
+    <string name="clone">Clone</string>
+    <string name="error_ssh_unsupported">SSH support is coming. Use an https:// URL for now.</string>
+    <string name="error_url_required">Remote URL is required.</string>
+    <string name="error_auth_failed">Authentication failed. Check your username and token.</string>
+    <string name="pat_help">Use a fine-grained personal access token with repo contents read/write. Some SSO-protected hosts require fine-grained PATs.</string>
+
+    <!-- File browser -->
+    <string name="new_file">New file</string>
+    <string name="new_folder">New folder</string>
+    <string name="sync">Sync</string>
+    <string name="push">Push</string>
+    <string name="repository_status">Repository status</string>
+    <string name="repo_root">Repo root</string>
+
+    <!-- Editor -->
+    <string name="edit">Edit</string>
+    <string name="preview">Preview</string>
+    <string name="save">Save</string>
+    <string name="unsaved_changes">Unsaved changes</string>
+    <string name="unsaved_changes_body">You have unsaved changes. Save before leaving?</string>
+    <string name="discard">Discard</string>
+    <string name="cancel">Cancel</string>
+    <string name="commit_message">Commit message</string>
+
+    <!-- Viewer -->
+    <string name="preview_not_supported">Preview not supported</string>
+
+    <!-- Status sheet -->
+    <string name="pull">Pull</string>
+    <string name="discard_all_changes">Discard all changes</string>
+    <string name="discard_all_confirm">Discard ALL uncommitted changes in this repository? This cannot be undone.</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="commit_author_name">Commit author name</string>
+    <string name="commit_author_email">Commit author email</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="about">About</string>
+</resources>

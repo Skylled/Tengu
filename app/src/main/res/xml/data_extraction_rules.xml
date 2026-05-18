@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup is disabled app-wide (see android:allowBackup="false"). Cloud backup
+     of the repos/ directory would also back up the .git working copies, and the
+     PAT lives in EncryptedSharedPreferences which must never leave the device.
+     Git is the export path; this is documented in onboarding. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" />
+    </device-transfer>
+</data-extraction-rules>
